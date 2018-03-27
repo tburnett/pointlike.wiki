@@ -1,0 +1,13 @@
+Welcome to the pointlike wiki!
+
+##  Interface to [fermipy](https://github.com/fermiPy/fermipy)
+Requirement for code:
+Inputs:
+* binned data in the standard gammapy sparse HEALPix format. (Nominally 4 bins / decade, 100 MeV to 1 TeV, front/back event types). The FITS file has BANDS and SKYMAP HDU tables, for the full sky.
+* IRF, currently P8R3_SOURCE_V2
+* Livetime cube, ltcube_8years_zmax100.fits
+* ROI specification
+* XML files describing selected sources in and near the ROI
+
+Output:
+* A set of files for each "component", one for each of the 32 entries in the nommial BANDS hdu. Certainly selecting the subset of pixels containing data to fit. But does gtlike support a sparse array? 
