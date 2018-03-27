@@ -20,4 +20,4 @@ Code to generate the FITS files from FT1 is [here](https://github.com/tburnett/p
 
 Studying gtanalysis.py and playing with config dicts:
 * setting config['gtlike']['use_external_srcmap'] to True bypasses gtselect and gtbin. Setup then fails since the file bexpmap_00.fits does not exist. 
-* There are ~40 loops over a list self.components, which I are instances of GTBinnedAnalysis. Clearly I want to generate such a list. The code is in _create_component and _create_component_configs. The default is to create one component with name '00', and config the global config.
+* There are ~40 loops over a list self.components, which are instances of GTBinnedAnalysis. Clearly I want to generate such a list. The code is in _create_component and _create_component_configs. The default is to create one component with name '00', and config the global config.
