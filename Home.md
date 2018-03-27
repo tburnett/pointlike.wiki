@@ -10,4 +10,5 @@ Inputs:
 * XML files describing selected sources in and near the ROI
 
 Output:
-* A set of files for each "component", one for each of the 32 entries in the nommial BANDS hdu. Certainly selecting the subset of pixels containing data to fit. But does gtlike support a sparse array? 
+* A set of files for each "component", one for each of the 32 entries in the nomminal BANDS HDU. Certainly selecting the subset of pixels containing data to fit. But does gtlike support a sparse array? I go up to nside=1024.
+* A config.yaml file for input to GTAnalysis
