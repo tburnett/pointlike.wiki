@@ -1,7 +1,12 @@
 Welcome to the pointlike wiki!
 
 ##  Interface to [fermipy](https://github.com/fermiPy/fermipy)
-Requirement for code:
+The basic idea is to create a fermipy environment from a pointlike all-sky model, to allow
+* Comparison of fits, especially to assess the difference between diffuse treatments
+* Make the analysis of a specific source accessible to others
+* Allow use of the display tools
+
+Requirements for code are:
 
 Inputs:
 * binned data in the gammapy standard [sparse HEALPix format](http://gamma-astro-data-formats.readthedocs.io/en/latest/skymaps/healpix/index.html#hpx-bands-table) (Nominally 4 bins / decade, 100 MeV to 1 TeV, front/back event types). The FITS file has BANDS and SKYMAP HDU tables, for the full sky. Importantly, the `nside`parameter varies according to energy and event type, from 64 to 1024.
